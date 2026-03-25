@@ -1,0 +1,53 @@
+---
+description: "User personas for Appfire apps — consult when building UI for specific audiences"
+alwaysApply: true
+---
+
+# User Personas
+
+This repo contains 18 synthetic personas representing real users of Appfire apps in the Atlassian ecosystem. Each persona has motivations, frustrations, evaluation criteria, and communication tone.
+
+## When to consult personas
+
+- **Building UI for a specific Appfire app** → check `guidelines/personas/app-mapping.md` for which personas use that app, then read the relevant persona files.
+- **Designing forms, workflows, or approval flows** → read the persona that will USE that flow to understand their tolerance for steps, complexity, and technical language.
+- **Writing UI text, labels, or error messages** → adapt vocabulary and detail level to the persona's technical background.
+- **Choosing information density and hierarchy** → check what each persona prioritizes (speed vs. auditability vs. simplicity).
+
+## Persona groups
+
+| Group | Personas | Tech level | Primary need |
+|-------|----------|-----------|-------------|
+| Engineering | Software Engineer / Developer | High | Speed, flow, zero friction |
+| Enterprise Executive | CIO, CTO | Strategic | Outcomes, risk, scalability |
+| IT Operations | IT Director, Service Desk Lead, SysAdmin, Change Manager | Medium–High | Reliability, SLAs, automation |
+| Portfolio & PMO | PMO Lead, Portfolio/Program Mgr, Resource Mgr, Project Mgr | Medium | Governance, visibility, predictability |
+| Product Leadership | CPO, PM / PO | Medium | Better decisions, outcomes, clarity |
+| Security & Risk | CISO, IT Security / Compliance Officer, CRO | Medium–High | Compliance, audit trails, enforced controls |
+| Procurement | Procurement Manager | Medium | Cost, compliance, traceability |
+| Business User | Business User | Low | Simplicity, clarity, minimal effort |
+
+## Critical design implications
+
+- **Business User** (low technical tolerance): minimize jargon, reduce steps, lower cognitive load. If they use the UI, test for clarity above all.
+- **Change Manager** and **Security/Compliance** personas: demand ENFORCED workflows — no optional steps, no bypass paths, full traceability.
+- **Executives** (CIO, CTO, CPO, CRO): care about OUTCOMES and RISK, not features — dashboards and labels must communicate value and confidence.
+- **Software Engineer**: low tolerance for friction — every unnecessary click or field costs adoption.
+- **Project Manager / PMO**: need predictability and governance — surfaces must show status, risk, and dependencies clearly.
+
+## Appfire apps → personas (quick lookup)
+
+| App | Key personas |
+|-----|-------------|
+| 7pace Timetracker | Engineer, PM, PMO, Portfolio Mgr, Resource Mgr, CIO, CTO |
+| BigPicture | PM, PMO, Portfolio Mgr, Resource Mgr, CIO, CTO |
+| CDM | PM, PMO, Portfolio Mgr, Resource Mgr, Engineer, Business User |
+| CMJ | CISO, Security Officer, CRO, IT Director, Service Desk, SysAdmin, Change Mgr, Procurement |
+| Dashboard Hub Pro | IT Director, Service Desk, SysAdmin, Change Mgr, PMO, Portfolio Mgr, Resource Mgr, PM |
+| Flow | CIO, CTO, CISO, Security Officer, CRO, PMO, Portfolio Mgr, Resource Mgr, PM |
+| JMWE | IT Director, Service Desk, SysAdmin, Change Mgr, Procurement |
+| Rich Filters | CIO, CTO, CISO, Security Officer, CRO, PMO, Portfolio Mgr, Resource Mgr, PM, CPO, PM/PO |
+
+Full mapping with all apps: `guidelines/personas/app-mapping.md`
+All personas: `guidelines/personas/README.md`
+Individual persona files: `guidelines/personas/<role>.md`

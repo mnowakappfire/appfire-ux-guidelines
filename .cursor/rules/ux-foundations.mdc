@@ -1,0 +1,51 @@
+---
+description: "Core UX foundations: accessibility, semantic HTML, token-only styling, spacing, typography, elevation"
+alwaysApply: true
+---
+
+# UX Foundations
+
+When building any UI, follow these design system foundations. For full detail, consult the linked guideline files.
+
+## Accessibility
+
+- Contrast ratios: **4.5:1** for text < 24 px; **3:1** for large text (≥ 24 px) and UI graphics.
+- Never rely on color alone to convey meaning — always pair with text, icon, or pattern.
+- Use semantic HTML (`header`, `nav`, `main`, `section`, `footer`) — not generic `div`/`span`.
+- Respect `prefers-reduced-motion`. Provide text alternatives for images. Use visible, accessible labels.
+- Interactive elements must be keyboard-reachable and have a visible focus indicator.
+- Full reference: `guidelines/foundations/accessibility.md`
+
+## Color tokens
+
+- Use **only** design-token colors. Never raw hex, `rgb()`, or default Tailwind palette values.
+- Choose tokens by **role** (`brand`, `danger`, `warning`, `success`, `discovery`, `information`), not by hue.
+- Emphasis levels: `subtlest` → `subtler` → `subtle` → `bolder` (more contrast = more attention).
+- Inverse tokens exist for text/icons on bold backgrounds (e.g. `warning.inverse` on yellow).
+- Dark mode is automatic via tokens — never branch on theme manually.
+- Full reference: `guidelines/foundations/color/README.md`
+
+## Spacing
+
+- 8 px base unit. Token naming: `space.100` = 8 px, `space.200` = 16 px, `space.300` = 24 px.
+- Small values (0–8 px): icon–text gaps, badge padding, button groups, input padding.
+- Medium values (12–24 px): button padding, card internals, section spacing.
+- Large values (32–80 px): page-level layout, content separation.
+- Group related elements closer together; separate unrelated elements with more space.
+- Full reference: `guidelines/foundations/spacing.md`
+
+## Typography
+
+- Heading tokens: `font.heading.xxlarge` (32 px) → `font.heading.xxsmall` (12 px). Use for titles and subheadings.
+- Body tokens: `font.body.large` (16 px), `font.body` (14 px, default), `font.body.small` (12 px).
+- One `h1` per page. Never skip heading levels. Use Bold sparingly for emphasis only.
+- Use `font: var(--ds-font-*)` — it sets size, weight, line-height, and family together.
+- Full reference: `guidelines/foundations/typography/README.md`
+
+## Elevation
+
+- Surface hierarchy: **sunken** → **default** → **raised** → **overlay**.
+- Always pair surface + shadow tokens (raised surface + raised shadow; overlay surface + overlay shadow).
+- Don't overuse raised/overlay — excessive shadows create visual noise.
+- Z-index scale: navigation 200, inline-dialog 300, popup 400, blanket 500, modal 510, flag 600, spotlight 700, tooltip 800.
+- Full reference: `guidelines/foundations/elevation.md`

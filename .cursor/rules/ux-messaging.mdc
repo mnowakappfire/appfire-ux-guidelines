@@ -1,0 +1,70 @@
+---
+description: "UX messaging patterns: errors, warnings, success, info, empty states, feature discovery"
+globs: ["**/*.tsx", "**/*.jsx"]
+---
+
+# UX Messaging Patterns
+
+Apply when building any UI that communicates status, feedback, or state to users.
+
+## Choosing the right component
+
+| Situation | Primary components |
+|-----------|-------------------|
+| Error (after action) | Flag, Inline message, Modal dialog, Section message |
+| Warning (before action) | Banner, Flag, Section message, Inline message, Modal dialog |
+| Success confirmation | Flag, Inline message, Modal dialog |
+| Information | Flag, Inline message, Section message |
+| Feature discovery | Benefits modal, Spotlight, Flag |
+| Nothing to display | Empty state |
+
+- **Banner** — critical system-level messages only; pushes content down.
+- **Flag** — event-driven overlay at bottom-left; confirmations, alerts, acknowledgments.
+- **Section message** — alerts about something in a specific section; appears above affected area.
+- **Inline message** — icon + message for required actions or important info; can expand.
+- **Modal dialog** — layer above page for short-term tasks or critical confirmations.
+- Full reference: `guidelines/foundations/content/designing-messages/README.md`
+
+## Error messages
+
+- **Title:** 3–4 words, informative, scannable. Don't explain the fix in the title.
+- **Body:** reason + how to fix + what happens if they don't. 1–2 sentences. No jargon.
+- If cause is unknown, say "something went wrong" — never invent a reason.
+- Use **"we"** not "you" (avoid blame). No "sorry" or "please".
+- Backup solution pattern: most likely cause + simplest fix first; alternative in second sentence.
+- Full reference: `guidelines/foundations/content/designing-messages/error-messages.md`
+
+## Warning messages
+
+- Warnings appear **before** an action (errors appear after).
+- **Body:** reason for warning + potential problem + how to act + consequences of inaction.
+- Use "we're" instead of "you're" to avoid blaming.
+- Patterns: raise awareness (no immediate action), highlight imminent problem (action required), confirm risky action (commit + cancel).
+- Full reference: `guidelines/foundations/content/designing-messages/warning-messages.md`
+
+## Success messages
+
+- **Avoid** "Success!" or "successfully". Confirm what happened + offer link to result.
+- Frequent messages → more concise, less delight. Big milestones → more playful.
+- CTA often optional. Always allow dismissal.
+- Full reference: `guidelines/foundations/content/designing-messages/success-messages.md`
+
+## Empty states
+
+- **Title:** describe the state or what users can do. Good place for a "wink".
+- **Body:** reason for empty state + where to go next. If nothing to do, celebrate finishing.
+- **CTA:** imperative verb ("Create", "Try") + dismiss option. 1–2 words. Not "OK".
+- Distinguish empty state (tasks done) from blank slate (never used a feature).
+- Full reference: `guidelines/foundations/content/designing-messages/empty-state.md`
+
+## Information messages
+
+- Get to the point. Say why it matters, then let the user get back to work.
+- Don't disrupt workflow with the message itself.
+- Full reference: `guidelines/foundations/content/designing-messages/info-messages.md`
+
+## Feature discovery
+
+- Communicate **benefits**, not just features ("Find work faster" not "New search").
+- Bold and optimistic tone. Clear CTA if appropriate.
+- Full reference: `guidelines/foundations/content/designing-messages/feature-discovery.md`

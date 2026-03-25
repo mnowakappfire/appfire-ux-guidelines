@@ -1,0 +1,53 @@
+---
+description: "UX writing rules: voice, tone, grammar, inclusive language, date/time formatting"
+globs: ["**/*.tsx", "**/*.jsx", "**/*.ts"]
+---
+
+# UX Content & Writing
+
+Apply these rules whenever generating user-facing text: labels, tooltips, messages, headings, descriptions, CTAs.
+
+## Voice
+
+Bold, optimistic, practical with a wink. Voice stays consistent; **tone** adapts to context and emotional state.
+
+## Tone by situation
+
+- **Error / confusion** → Inform to build trust. Be clear, prescriptive, not alarming.
+- **Learning / onboarding** → Empower to inspire action. Be a teacher with empathy.
+- **Uncertainty** → Encourage along the path. Acknowledge challenges, guide gracefully.
+- **Success** → Delight. Celebrate proportionally — flowers, not puppies.
+- **Stress / deadline** → Satisfy expectations. Quick, thorough answers, then get out of the way.
+- **New feature** → Be bold and optimistic. Communicate benefits, not just changes.
+- Full reference: `guidelines/foundations/content/voice-tone.md`
+
+## Grammar & style
+
+- **Sentence case** everywhere (titles, buttons, labels, headings, menu items).
+- **Active voice.** Present tense for instructions. Past tense for completed actions ("File created").
+- Use **contractions** ("can't" not "cannot"). Use **Oxford comma** ("Jira, Confluence, and Bitbucket").
+- **US English** spelling (color, organization, labeled).
+- Don't use "e.g.", "i.e.", "etc.", "&" — they're not localization-friendly.
+- **Imperative verbs** for CTAs: "Save", "Create", "Remove" — never "OK" or "Done".
+- No exclamation marks in UI. Avoid "please" and "sorry" in error messages.
+- **Bold** for static UI element references (button names, menu items). Sentence case, no period in headings.
+- Lists: max 6 items. Fragments lowercase, no period. Complete sentences capitalized with period.
+- Numbers: use digits generally. Write out at start of sentence and for "zero"/"one" if confused with letters.
+- Full reference: `guidelines/foundations/content/language-and-grammar.md`
+
+## Inclusive language
+
+- **Person-first** language ("people with disabilities"). Use **they/them** when pronouns are unknown.
+- Don't claim things are "easy" or "simple" — it excludes people and is imprecise.
+- No idioms, metaphors, or jargon — they resist translation and confuse global audiences.
+- **Descriptive links** ("About Rovo") not vague ("Learn more", "Click here").
+- Forms: use "Full name" not first/last/salutation. Offer "prefer not to answer". Don't set default groups.
+- Full reference: `guidelines/foundations/content/inclusive-writing.md`
+
+## Date & time
+
+- Use i18n libraries. **Never hardcode** date/time formats.
+- **Relative time** for recent events ("3 minutes ago"). Always provide actual timestamp via tooltip.
+- Lowercase "a.m." and "p.m." with periods and space ("6:30 a.m."). Use "noon"/"midnight" instead of "12 am/pm".
+- Date ranges: use "to" not hyphens ("2024 to 2025"). No ordinals in dates (not "1st", "2nd").
+- Full reference: `guidelines/foundations/content/date-time.md`

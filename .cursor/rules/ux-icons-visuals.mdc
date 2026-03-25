@@ -1,0 +1,43 @@
+---
+description: "Icons, illustrations, logos, border, and radius usage rules"
+globs: ["**/*.tsx", "**/*.jsx"]
+---
+
+# Icons, Illustrations & Visual Details
+
+## Icons
+
+- Default size: **16 px**. Small (12 px) only for chevrons in buttons/dropdowns, field validation, badges, tags, secondary actions.
+- Always **pair icons with a text label** where possible — icons alone are ambiguous.
+- Color via design tokens: icon-specific color tokens or matching text color tokens. Both guarantee sufficient contrast.
+- Prefer existing Atlaskit icons before creating custom SVGs. Custom SVGs only for brand-specific assets; keep fills on `currentColor`.
+- Visual style: 1.5 px stroke, rounded external corners, sharp internal corners, square end caps.
+- Full reference: `guidelines/foundations/iconography.md`
+
+## Illustrations
+
+- Three types by complexity: **Hero** (complex, metaphorical) → **Spot hero** (simplified, high impact) → **Spot** (simplest, literal — common in empty states).
+- Use pre-made compositions. Never combine or hack multiple illustrations together.
+- Display at recommended size — don't shrink to icon size or enlarge beyond prescribed dimensions.
+- Illustrations convey meaning — never use purely as decoration without purpose.
+- Full reference: `guidelines/foundations/illustrations.md`
+
+## Logos
+
+- Use the logo component with pre-defined sizes and radius — don't alter.
+- Three color options: Brand, Inverse, Neutral. No unapproved colors, drop shadows, or outlines.
+- Minimum clearance: height/width of the wordmark around the logo.
+- Full reference: `guidelines/foundations/logos.md`
+
+## Border
+
+- Default width: **1 px** (`border.width`). Selected/focused: **2 px** (`border.width.selected` / `border.width.focused`).
+- Always pair width + color tokens: selected width with selected color, focused width with focused color.
+- Consider contrast with accent backgrounds — pair subtle backgrounds with accent borders for 3:1 ratio.
+- Full reference: `guidelines/foundations/border.md`
+
+## Radius
+
+- Token scale: `xsmall` (2 px, badges) → `small` (4 px, labels/tags) → `medium` (6 px, buttons/inputs) → `large` (8 px, cards) → `xlarge` (12 px, modals/tables) → `full` (circle, avatars).
+- Focus ring: component radius + 2 px, offset 2 px from bounding box.
+- Full reference: `guidelines/foundations/radius.md`
